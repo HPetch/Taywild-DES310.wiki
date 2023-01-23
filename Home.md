@@ -6,6 +6,6 @@ Make sure you install Unity Hub and go to the [Download Archive](https://unity.c
 ***
 ## Some important documents
 Some plugins are being used for this project. Some handy links are included below that are being used quite a lot:
-* TextMesh Pro rich text guide: http://digitalnativestudios.com/textmeshpro/docs/rich-text/
-* LeanTween documentation: https://dentedpixel.com/LeanTweenDocumentation/classes/LeanTween.html
-* Unity manual: https://docs.unity3d.com/2022.1/Documentation/Manual/index.html
+* [TextMesh Pro rich text guide](http://digitalnativestudios.com/textmeshpro/docs/rich-text/)
+* [LeanTween documentation](https://dentedpixel.com/LeanTweenDocumentation/classes/LeanTween.html)
+* [Unity manual](https://docs.unity3d.com/2022.1/Documentation/Manual/index.html)
