@@ -10,11 +10,11 @@ Unity's Awake is only used for setting singleton instances. any other initialisa
 Use `#region` & `#endregion` to split the code within a script, these regions should be:
 > Events
 > Variables
-> * Public Variables
-> * Protected Variables
-> * Private Variables
+> > Public Variables
+> > Protected Variables
+> > Private Variables
 > Functions
-> * Initialisation
+> > Initialisation
 
 
 **Variable Names**
