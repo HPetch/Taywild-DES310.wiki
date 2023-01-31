@@ -17,15 +17,15 @@ Use `#region` & `#endregion` to split the code within a script, these regions sh
 
 * Variables
 
-* > Public Variables
+*  Public Variables
 
-* > Protected Variables
+*  Protected Variables
 
-* > Private Variables
+*  Private Variables
 
 * Functions
  
-* > Initialisation
+*  Initialisation
 
 
 
