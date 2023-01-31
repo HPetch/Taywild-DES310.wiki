@@ -29,6 +29,7 @@ Functions
 
 
 
+
 **Variable Names**
 
 Avoid short / abbreviated variable names, the length of the name has no computational cost so the more descriptive the name the better.
