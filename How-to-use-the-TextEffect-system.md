@@ -21,3 +21,13 @@ The `TextEffect System` executes in the editor so you will be able to preview yo
 
 ### jiggle
 ![Jiggle Text Effects](https://user-images.githubusercontent.com/38575320/218217687-36346838-20e3-4e9f-8ad6-9c6588cff259.gif)
+
+### type_speed_
+![Text Effect Type Speed](https://user-images.githubusercontent.com/38575320/218596622-f9227cae-9674-4955-8129-26d03444d99f.gif)
+
+![Text Effect Type Speed](https://user-images.githubusercontent.com/38575320/218596626-25a2aa01-2184-444b-998f-655e1c29284c.PNG)
+
+### wait_
+![Text Effect Wait](https://user-images.githubusercontent.com/38575320/218596628-ae2e81bb-b6e4-48a1-89b1-70354c25d09b.gif)
+
+![Text Effect Wait](https://user-images.githubusercontent.com/38575320/218596630-b3f5bfce-0fff-4e10-bb49-4b8f7b2fa25d.PNG)
