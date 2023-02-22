@@ -23,10 +23,14 @@ UI_Dialogue_TextBox_02
 PascalCase is the practice of capitalising each concentrated word: LikeThis. ThisSystemMakesItEasyToSeprateAndIdentifyWordsEasily. 
 
 ## Type/Prefixes
-| Syntax      | Description |
+| Prefix      | Type |
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| D_      | Decoration       |
+| UI_   | User Interface        |
+| C_      | Character      |
+| E_   | Environment        |
+| S_      | Sound       |
+| F_   | Font        |
 
 ## Numbering
 Numbering can be used to identify different versions of an asset. For example:
